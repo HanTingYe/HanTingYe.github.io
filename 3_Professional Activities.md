@@ -54,34 +54,57 @@ sidebar_link: true
 
 ### PhD Students
 
+#### Duke University, Electrical and Computer Engineering
+
 * [Tianyuan Du](https://alextydu.github.io/) — Summer 2025 - Present.
 * [Christian Fronk](https://www.linkedin.com/in/christian-fronk-a015521a3/) — Summer 2025 - Spring 2026.
+
+#### [Collaborative Human AI (CHAI) Center](https://chai.gsu.edu/people/students/)
+
 * [Amir Sabbaghziarani](https://amir-sbg.github.io/) — Summer 2025 - Spring 2026.
 
 ### Master's Students
 
-* [Spades Zhou](https://www.linkedin.com/in/yiqin-spades-zhou-53b903383/) — Fall 2026 - Present.
-* Christine Yang, Duke — Fall 2025 - Present.
+#### Duke University, Computer Science
+
+* Christine Yang — Fall 2025 - Present.
+
+#### Duke University, Game Design, Development & Innovation
+
 * [James Yong](https://www.linkedin.com/in/jamesyong42/) — Fall 2025 - Present.
 * [Diego Medina Molina](https://www.linkedin.com/in/diego-a-medina-molina/) — Summer 2026 - Present.
 * [Jiacheng Guo](https://www.linkedin.com/in/jiacheng-guo-takaya/) — Fall 2025 - Present.
-* [Yanhe Zhu, Duke](https://www.linkedin.com/in/yanhe-zhu-duke-ece) — Fall 2025 - Spring 2026.
-* [Qi Chen, Duke](https://www.linkedin.com/in/qi-chen-426318327/) — Fall 2025 - Spring 2026.
-* [Niels van der Kolk, TU Delft](https://www.linkedin.com/in/niels-van-der-kolk-a61b50174/) — Spring 2023.
-* [Tolga Parlan, TU Delft](https://www.linkedin.com/in/tolgaparlan/) — Spring 2022.
+* [Spades Zhou](https://www.linkedin.com/in/yiqin-spades-zhou-53b903383/) — Fall 2026 - Present.
+
+#### Duke University, Electrical and Computer Engineering
+
+* [Yanhe Zhu](https://www.linkedin.com/in/yanhe-zhu-duke-ece) — Fall 2025 - Spring 2026.
+* [Qi Chen](https://www.linkedin.com/in/qi-chen-426318327/) — Fall 2025 - Spring 2026.
+
+#### TU Delft, Faculty of Electrical Engineering, Mathematics and Computer Science
+
+* [Niels van der Kolk](https://www.linkedin.com/in/niels-van-der-kolk-a61b50174/) — Spring 2023.
+* [Tolga Parlan](https://www.linkedin.com/in/tolgaparlan/) — Spring 2022.
 * [Hao Liu](https://haoliu001.github.io/) — Fall 2021.
 
 ### Undergraduate Students
 
-* [Valiantsin Kasabrukhau, Duke](https://www.linkedin.com/in/valiantsin-kasabrukhau/) — Spring 2026 - Present, **ACM HotMobile 2026 Best Demo Award**.
+#### Duke University, Computer Science
+
+* [Valiantsin Kasabrukhau](https://www.linkedin.com/in/valiantsin-kasabrukhau/) — Spring 2026 - Present, **ACM HotMobile 2026 Best Demo Award**.
+* [Sulaiman Khydyr uulu](https://www.linkedin.com/in/sulaimankhydyr/) — Spring 2026, **ACM HotMobile 2026 Best Demo Award**.
+* [Sofia Radkova](https://www.linkedin.com/in/sofa-radkova/) — Spring 2026.
+* [Skylar Knight](https://www.linkedin.com/in/skylarhknight/) — Fall 2025 - Spring 2026, *Graduation with Distinction*.
+* [Jamie Tan](https://www.linkedin.com/in/jamietandev/) — Spring 2026.
+
+#### Duke University, Electrical and Computer Engineering
+
 * [Noella Yang](https://www.linkedin.com/in/noellayang/) — Fall 2026 - Present.
-* [Sulaiman Khydyr uulu, Duke](https://www.linkedin.com/in/sulaimankhydyr/) — Spring 2026, **ACM HotMobile 2026 Best Demo Award**.
-* [Jamie Tan, Duke](https://www.linkedin.com/in/jamietandev/) — Spring 2026.
-* [Sofia Radkova, Duke](https://www.linkedin.com/in/sofa-radkova/) — Spring 2026.
-* [Skylar Knight, Duke](https://www.linkedin.com/in/skylarhknight/) — Fall 2025 - Spring 2026, *Graduation with Distinction*.
-* [Nathaniel Corey, Duke](https://www.linkedin.com/in/nathaniel-c-00b128255/) — Spring 2026.
+* [Nathaniel Corey](https://www.linkedin.com/in/nathaniel-c-00b128255/) — Spring 2026.
 
 ### High School Students
+
+#### [North Carolina School of Science and Mathematics (NCSSM) Summer Research & Innovation Program](https://research-innovation.ncssm.edu/durham/summer-ri-program)
 
 * Adrian Willett, Duke — Summer 2025, now an undergraduate student at the University of Toronto.
 * Dhun Pandya, Duke — Summer 2025, now an undergraduate student at the North Carolina State University.
